@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "160762751120",
+    "firebase_url": "https://mroverride-176c1-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mroverride-176c1",
+    "storage_bucket": "mroverride-176c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160762751120:android:73bfbdaa9d0aac99add015",
+        "android_client_info": {
+          "package_name": "com.mrtechbd.mroverride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACEi0FkWlZ6vOKAtgbKI6nL28GXwh1b10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
